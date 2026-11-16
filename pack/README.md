@@ -1,0 +1,38 @@
+# python-situational-awareness
+
+Python situational awareness and discovery modules
+
+## Modules
+
+- `python_discovery_nameserver`
+- `python_situational_awareness_host_multi_linpeas`
+- `python_situational_awareness_host_multi_suidguidsearch`
+- `python_situational_awareness_host_multi_worldwriteablefilesearch`
+- `python_situational_awareness_host_osx_hijackscanner`
+- `python_situational_awareness_host_osx_situational_awareness`
+- `python_situational_awareness_host_processes`
+- `python_situational_awareness_host_system_language`
+- `python_situational_awareness_host_vm_detection`
+- `python_situational_awareness_network_active_directory_dscl_get_groupmembers`
+- `python_situational_awareness_network_active_directory_dscl_get_groups`
+- `python_situational_awareness_network_active_directory_dscl_get_users`
+- `python_situational_awareness_network_active_directory_get_computers`
+- `python_situational_awareness_network_active_directory_get_domaincontrollers`
+- `python_situational_awareness_network_active_directory_get_fileservers`
+- `python_situational_awareness_network_active_directory_get_groupmembers`
+- `python_situational_awareness_network_active_directory_get_groupmemberships`
+- `python_situational_awareness_network_active_directory_get_groups`
+- `python_situational_awareness_network_active_directory_get_ous`
+- `python_situational_awareness_network_active_directory_get_userinformation`
+- `python_situational_awareness_network_active_directory_get_users`
+- `python_situational_awareness_network_dcos_chronos_api_add_job`
+- `python_situational_awareness_network_dcos_chronos_api_delete_job`
+- `python_situational_awareness_network_dcos_chronos_api_start_job`
+- `python_situational_awareness_network_dcos_etcd_crawler`
+- `python_situational_awareness_network_dcos_marathon_api_create_start_app`
+- `python_situational_awareness_network_dcos_marathon_api_delete_app`
+- `python_situational_awareness_network_find_fruit`
+- `python_situational_awareness_network_gethostbyname`
+- `python_situational_awareness_network_http_rest_api`
+- `python_situational_awareness_network_port_scan`
+- `python_situational_awareness_network_smb_mount`
