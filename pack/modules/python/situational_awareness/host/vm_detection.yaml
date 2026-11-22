@@ -26,6 +26,15 @@ script: |
   import os
   import subprocess
 
+  def run_command(cmd):
+      # Shell output as text; Popen, since check_output is 2.7+.
+      proc = subprocess.Popen(cmd, shell=True, stdout=subprocess.PIPE,
+                              stderr=subprocess.PIPE)
+      out = proc.communicate()[0]
+      if not isinstance(out, str):
+          out = out.decode('utf-8', 'replace')
+      return out
+
   results = []
   vm_detected = False
   vm_strings = ['vmware', 'virtualbox', 'kvm', 'qemu', 'xen',
