@@ -26,10 +26,6 @@ comments:
   - 'Marathon REST API: https://mesosphere.github.io/marathon/docs/rest-api.html'
   - 'Marathon REST API: https://open.mesosphere.com/advanced-course/marathon-rest-api/'
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Target
     description: FQDN, domain name, or hostname to lookup on the remote target.
     required: true

@@ -41,10 +41,6 @@ min_language_version: '2.6'
 comments:
   - "Heavily adapted from @patrickwardle's script: https://github.com/synack/DylibHijack/blob/master/scan.py"
 options:
-  - name: Agent
-    description: Agent to run the module on.
-    required: true
-    value: ''
   - name: Path
     description: Scan all binaries recursively, in a specific path.
     required: false

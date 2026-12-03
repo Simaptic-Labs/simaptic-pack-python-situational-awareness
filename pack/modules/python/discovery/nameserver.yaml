@@ -21,9 +21,5 @@ language: python
 min_language_version: '3.6'
 comments:
   - https://attack.mitre.org/techniques/T1016/001/
-options:
-  - name: Agent
-    description: Agent to execute module on
-    required: true
-    value: ''
+options: []
 script_path: 'python/discovery/nameserver.py'

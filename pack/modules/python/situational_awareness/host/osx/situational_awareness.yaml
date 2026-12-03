@@ -38,10 +38,6 @@ min_language_version: '2.6'
 comments:
   - ''
 options:
-  - name: Agent
-    description: Agent to run from.
-    required: true
-    value: ''
   - name: HistoryCount
     description: The number of messages to enumerate from most recent.
     required: true

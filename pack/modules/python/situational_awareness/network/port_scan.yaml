@@ -24,10 +24,6 @@ min_language_version: '3'
 comments:
   - CIDR Parser credits to http://bibing.us.es/proyectos/abreproy/12106/fichero/ARCHIVOS%252Fservidor_xmlrpc%252Fcidr.py
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Target
     description: Targets to scan in single, range 0-255 or CIDR format.
     required: true

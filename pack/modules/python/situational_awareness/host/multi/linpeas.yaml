@@ -25,9 +25,5 @@ language: python
 min_language_version: '3'
 comments:
   - https://github.com/carlospolop/PEASS-ng/tree/master/linPEAS
-options:
-  - name: Agent
-    description: Agent to run on.
-    required: true
-    value: ''
+options: []
 script_path: python/situational_awareness/LinPEAS.py

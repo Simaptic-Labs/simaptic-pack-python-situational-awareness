@@ -26,10 +26,6 @@ comments:
   - 'Docs: https://mesos.github.io/chronos/docs/api.html'
   - 'urllib2 PUT method credits to: http://stackoverflow.com/questions/21243834/doing-put-using-python-urllib2'
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Target
     description: FQDN, domain name, or hostname to lookup on the remote target.
     required: true
