@@ -1,4 +1,4 @@
-# empire-pack-python-situational-awareness
+# simaptic-pack-python-situational-awareness
 
 Python situational awareness and discovery modules
 
