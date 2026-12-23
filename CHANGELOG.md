@@ -5,6 +5,12 @@ All notable changes to `simaptic-pack-python-situational-awareness` are document
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.2]
+
+### Fixed
+
+- `WorldWriteableFileSearch` had `print)` instead of `print(`, causing `SyntaxError: unmatched ')'` at runtime.
+
 ## [1.0.1]
 
 ### Fixed
